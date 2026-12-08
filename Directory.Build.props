@@ -1,0 +1,36 @@
+<Project>
+  <!-- 全项目统一配置。__PROJECT__ 占位符由 new-project.mjs 替换为项目名。 -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- 严格编译：警告即错误，全量分析器 -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-all</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <!-- 应用版本：部署产物可追溯 -->
+    <Version>0.1.0</Version>
+
+    <!-- 应用默认不开 AOT：按发布目标裁剪后再启用（见 docs/项目规范.md §四）。
+    <PublishAot>true</PublishAot>
+    <IsAotCompatible>true</IsAotCompatible>
+    -->
+
+    <!-- SourceLink：堆栈与包页可回到源码 -->
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <!-- 测试项目覆盖：不要求 XML 文档，保留严格编译 -->
+  <PropertyGroup Condition="$(MSBuildProjectName.EndsWith('.Tests'))">
+    <IsPackable>false</IsPackable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ContinuousIntegrationBuild>false</ContinuousIntegrationBuild>
+    <NoWarn>$(NoWarn);CA2007;CA1062;CA1031;CS1591</NoWarn>
+  </PropertyGroup>
+</Project>

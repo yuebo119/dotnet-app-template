@@ -1,5 +1,5 @@
 <Project>
-  <!-- 全项目统一配置。__PROJECT__ 占位符由 new-project.mjs 替换为项目名。 -->
+  <!-- 全项目统一配置。TemplateProject 占位符由 new-project.mjs 替换为项目名。 -->
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <LangVersion>latest</LangVersion>

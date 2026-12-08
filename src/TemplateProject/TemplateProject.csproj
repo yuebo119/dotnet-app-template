@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
-    <RootNamespace>__PROJECT__</RootNamespace>
-    <Description>__PROJECT__ 服务</Description>
+    <RootNamespace>TemplateProject</RootNamespace>
+    <Description>TemplateProject 服务</Description>
   </PropertyGroup>
 
   <ItemGroup>
@@ -9,6 +9,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <InternalsVisibleTo Include="__PROJECT__.Tests" />
+    <InternalsVisibleTo Include="TemplateProject.Tests" />
   </ItemGroup>
 </Project>

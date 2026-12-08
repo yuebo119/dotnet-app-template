@@ -1,11 +1,11 @@
-# __PROJECT__
+# TemplateProject
 
 一句话说明这个服务做什么、谁在用。
 
 ## 运行
 
 ```bash
-dotnet run --project src/__PROJECT__
+dotnet run --project src/TemplateProject
 ```
 
 默认监听 `http://localhost:5000`，健康检查 `GET /health` 返回 `{"status":"ok"}`。
@@ -14,7 +14,7 @@ dotnet run --project src/__PROJECT__
 
 ```bash
 dotnet build -c Release -warnaserror
-dotnet run --project test/__PROJECT__.Tests -c Release
+dotnet run --project test/TemplateProject.Tests -c Release
 ```
 
 要求 .NET SDK 11.0.100 或同 feature band 的补丁版（见 `global.json`）。

@@ -1,4 +1,4 @@
-using __PROJECT__;
+using TemplateProject;
 
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();

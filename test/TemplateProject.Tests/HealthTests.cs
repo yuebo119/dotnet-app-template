@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Mvc.Testing;
 using TUnit.Assertions;
 using TUnit.Core;
 
-namespace __PROJECT__.Tests;
+namespace TemplateProject.Tests;
 
 public class HealthTests
 {
